@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Emeka Johnson",
+    "email": "emeka@gmail.com",
+    "password": "1234",
+    "phone": "08011111111",
+    "vehicle": "Toyota Camry",
+    "plateNumber": "LAG-234-XY",
+    "rating": 4.8,
+    "available": true
+  },
+  {
+    "id": 2,
+    "name": "Tunde Bello",
+    "email": "tunde@gmail.com",
+    "password": "1234",
+    "phone": "08022222222",
+    "vehicle": "Honda Accord",
+    "plateNumber": "ABJ-567-KL",
+    "rating": 4.6,
+    "available": true
+  },
+  {
+    "id": 3,
+    "name": "Chidi Okafor",
+    "email": "chidi@gmail.com",
+    "password": "1234",
+    "phone": "08033333333",
+    "vehicle": "Hyundai Elantra",
+    "plateNumber": "EDO-890-MN",
+    "rating": 4.9,
+    "available": true
+  },
+  {
+    "id": 4,
+    "name": "Amina Yusuf",
+    "email": "amina@gmail.com",
+    "password": "1234",
+    "phone": "08044444444",
+    "vehicle": "Kia Rio",
+    "plateNumber": "KAN-123-PQ",
+    "rating": 4.5,
+    "available": true
+  },
+  {
+    "id": 5,
+    "name": "Ngozi Eze",
+    "email": "ngozi@gmail.com",
+    "password": "1234",
+    "phone": "08055555555",
+    "vehicle": "Nissan Sentra",
+    "plateNumber": "IMO-456-RS",
+    "rating": 4.7,
+    "available": false
+  },
+  {
+    "id": 6,
+    "name": "favour ikugbayigbe",
+    "email": "favourgmail.com",
+    "password": "1234",
+    "phone": "08099999999",
+    "vehicle": "Toyota Corolla",
+    "plateNumber": "LAG-999-AB",
+    "rating": 0,
+    "available": true
+  }
+]

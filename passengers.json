@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "favour",
+    "email": "favour@abuad.edu.ng",
+    "password": "1234",
+    "phone": "08012345678"
+  },
+  {
+    "id": 2,
+    "name": "Tola Adams",
+    "email": "tola@gmail.com",
+    "password": "1234",
+    "phone": "08077777777"
+  }
+]
